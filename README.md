@@ -8,24 +8,24 @@ Analisis mingguan permintaan skill di pasar kerja dari data lowongan kerja Linke
 
 ## Hasil Analisis Terbaru
 
-*Generated: 2026-08-10 — 329 lowongan dianalisis*
+*Generated: 2026-12-14 — 112 lowongan dianalisis (posted dalam 30 hari terakhir)*
 
 | Peringkat | Skill | Demand | % Lowongan | Dimiliki |
 |-----------|-------|--------|------------|----------|
-| 1 | n8n workflow SDK (TypeScript) | 230 | 69.9% | ✅ |
-| 2 | API contract design | 203 | 61.7% | ✅ |
-| 3 | RAG | 192 | 58.4% | ✅ |
-| 4 | n8n | 139 | 42.2% | ✅ |
-| 5 | Java | 136 | 41.3% | ✅ |
-| 6 | Git | 129 | 39.2% | ✅ |
-| 7 | Prompt engineering | 121 | 36.8% | ✅ |
-| 8 | Browser automation (Playwright) | 113 | 34.3% | ✅ |
-| 9 | ETL / normalisasi data multi-sumber | 110 | 33.4% | ✅ |
-| 10 | FastAPI | 108 | 32.8% | ✅ |
+| 1 | Git | 57 | 50.9% | ✅ |
+| 2 | Python | 52 | 46.4% | ✅ |
+| 3 | Workflow | 50 | 44.6% | ✅ |
+| 4 | Automation | 50 | 44.6% | ✅ |
+| 5 | RAG | 50 | 44.6% | ✅ |
+| 6 | REST | 41 | 36.6% | ✅ |
+| 7 | LLM | 37 | 33.0% | ✅ |
+| 8 | React | 36 | 32.1% | ✅ |
+| 9 | CI/CD | 35 | 31.2% | ❌ |
+| 10 | AWS | 29 | 25.9% | ✅ |
 
-**Gap yang perlu ditutup:** CI/CD (13.1%), Azure (10.6%).
+**Gap yang perlu ditutup:** CI/CD (31.2%, satu-satunya gap prioritas tinggi), lalu Rust (18.8%), Azure (17.0%), GCP (15.2%), Kubernetes (11.6%), Node.js (11.6%).
 
-**Pola pasar:** lowongan Automation/AI Engineer dominan meminta kombinasi *RAG + n8n + API contract design + prompt engineering* — 58% lowongan menyebut RAG, dan pasangan skill paling umum adalah `n8n workflow SDK ↔ RAG` (186 lowongan).
+**Pola pasar:** lowongan automation/AI engineer konsisten menggabungkan *Python + RAG + workflow automation*, dengan Git dan CI/CD sebagai syarat dasar engineering. Pasangan skill paling erat: `git ↔ workflow` (31 lowongan), `python ↔ rag` (29), `automation ↔ workflow` (29), `ci/cd ↔ git` (26).
 
 ## Cara Menjalankan
 
@@ -47,7 +47,7 @@ skill-demand-analysis/
 
 ## Catatan Metodologi
 
-- Data: lowongan yang di-scrape dari LinkedIn dan di-match otomatis (field `required_skills`, `nice_to_have_skills`, `top_matches`)
+- Data: lowongan LinkedIn, skill diekstrak dari teks JD (`required_skills`, `nice_to_have_skills`). Label `top_matches` **tidak** dihitung sebagai demand karena itu nama skill di portofolio pemilik (hasil embedding match), bukan permintaan pasar.
 - Matching skill pemilik: substring/core-keyword match terhadap `USER_SKILLS.md` (39 skill terverifikasi) + baseline CS
 - Analisis hanya melihat 4 minggu terakhir agar relevan dengan tren pasar saat ini
 

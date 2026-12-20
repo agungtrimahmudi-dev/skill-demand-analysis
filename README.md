@@ -8,24 +8,24 @@ Analisis mingguan permintaan skill di pasar kerja dari data lowongan kerja Linke
 
 ## Hasil Analisis Terbaru
 
-*Generated: 2026-12-14 — 112 lowongan dianalisis (posted dalam 30 hari terakhir)*
+*Generated: 2026-12-21 — 224 lowongan dianalisis (posted dalam 30 hari terakhir)*
 
 | Peringkat | Skill | Demand | % Lowongan | Dimiliki |
 |-----------|-------|--------|------------|----------|
-| 1 | Git | 57 | 50.9% | ✅ |
-| 2 | Python | 52 | 46.4% | ✅ |
-| 3 | Workflow | 50 | 44.6% | ✅ |
-| 4 | Automation | 50 | 44.6% | ✅ |
-| 5 | RAG | 50 | 44.6% | ✅ |
-| 6 | REST | 41 | 36.6% | ✅ |
-| 7 | LLM | 37 | 33.0% | ✅ |
-| 8 | React | 36 | 32.1% | ✅ |
-| 9 | CI/CD | 35 | 31.2% | ❌ |
-| 10 | AWS | 29 | 25.9% | ✅ |
+| 1 | Git | 108 | 48.2% | ✅ |
+| 2 | Automation | 105 | 46.9% | ✅ |
+| 3 | Workflow | 102 | 45.5% | ✅ |
+| 4 | RAG | 98 | 43.8% | ✅ |
+| 5 | Python | 97 | 43.3% | ✅ |
+| 6 | REST | 84 | 37.5% | ✅ |
+| 7 | React | 69 | 30.8% | ✅ |
+| 8 | LLM | 67 | 29.9% | ✅ |
+| 9 | CI/CD | 62 | 27.7% | ❌ |
+| 10 | Java | 59 | 26.3% | ✅ |
 
-**Gap yang perlu ditutup:** CI/CD (31.2%, satu-satunya gap prioritas tinggi), lalu Rust (18.8%), Azure (17.0%), GCP (15.2%), Kubernetes (11.6%), Node.js (11.6%).
+**Gap yang perlu ditutup:** CI/CD (27.7%, satu-satunya gap prioritas tinggi), lalu Rust (17.0%), Azure (17.0%), GCP (13.8%), Kubernetes (11.2%), Node.js (11.2%), Vector (10.7%).
 
-**Pola pasar:** lowongan automation/AI engineer konsisten menggabungkan *Python + RAG + workflow automation*, dengan Git dan CI/CD sebagai syarat dasar engineering. Pasangan skill paling erat: `git ↔ workflow` (31 lowongan), `python ↔ rag` (29), `automation ↔ workflow` (29), `ci/cd ↔ git` (26).
+**Pola pasar:** lowongan automation/AI engineer konsisten menggabungkan *Python + RAG + workflow automation*, dengan Git dan CI/CD sebagai syarat dasar engineering. Pasangan skill paling erat: `automation ↔ workflow` (63 lowongan), `git ↔ workflow` (58), `automation ↔ python` (55), `automation ↔ rag` (54).
 
 ## Cara Menjalankan
 

@@ -1,5 +1,5 @@
 # Learning Plan — Roadmap Menutupi Skill Gap
-*Generated: 2026-12-21 03:16*
+*Generated: 2026-12-28 03:11*
 
 ## 🎯 Prinsip
 - **Project-based**: setiap skill dipelajari via proyek nyata (bukan tutorial saja)

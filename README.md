@@ -8,24 +8,24 @@ Analisis mingguan permintaan skill di pasar kerja dari data lowongan kerja Linke
 
 ## Hasil Analisis Terbaru
 
-*Generated: 2026-12-21 — 224 lowongan dianalisis (posted dalam 30 hari terakhir)*
+*Generated: 2026-12-28 — 312 lowongan dianalisis (posted dalam 30 hari terakhir)*
 
 | Peringkat | Skill | Demand | % Lowongan | Dimiliki |
 |-----------|-------|--------|------------|----------|
-| 1 | Git | 108 | 48.2% | ✅ |
-| 2 | Automation | 105 | 46.9% | ✅ |
-| 3 | Workflow | 102 | 45.5% | ✅ |
-| 4 | RAG | 98 | 43.8% | ✅ |
-| 5 | Python | 97 | 43.3% | ✅ |
-| 6 | REST | 84 | 37.5% | ✅ |
-| 7 | React | 69 | 30.8% | ✅ |
-| 8 | LLM | 67 | 29.9% | ✅ |
-| 9 | CI/CD | 62 | 27.7% | ❌ |
-| 10 | Java | 59 | 26.3% | ✅ |
+| 1 | Git | 148 | 47.4% | ✅ |
+| 2 | Automation | 144 | 46.2% | ✅ |
+| 3 | Workflow | 142 | 45.5% | ✅ |
+| 4 | Python | 139 | 44.6% | ✅ |
+| 5 | RAG | 135 | 43.3% | ✅ |
+| 6 | REST | 116 | 37.2% | ✅ |
+| 7 | React | 98 | 31.4% | ✅ |
+| 8 | LLM | 95 | 30.4% | ✅ |
+| 9 | Java | 83 | 26.6% | ✅ |
+| 10 | CI/CD | 83 | 26.6% | ❌ |
 
-**Gap yang perlu ditutup:** CI/CD (27.7%, satu-satunya gap prioritas tinggi), lalu Rust (17.0%), Azure (17.0%), GCP (13.8%), Kubernetes (11.2%), Node.js (11.2%), Vector (10.7%).
+**Gap yang perlu ditutup:** CI/CD (26.6%, satu-satunya gap prioritas tinggi), lalu Rust (16.3%), Azure (16.3%), GCP (13.5%), Node.js (12.2%), Kubernetes (10.9%), Vue (10.6%), Vector (10.3%).
 
-**Pola pasar:** lowongan automation/AI engineer konsisten menggabungkan *Python + RAG + workflow automation*, dengan Git dan CI/CD sebagai syarat dasar engineering. Pasangan skill paling erat: `automation ↔ workflow` (63 lowongan), `git ↔ workflow` (58), `automation ↔ python` (55), `automation ↔ rag` (54).
+**Pola pasar:** lowongan automation/AI engineer konsisten menggabungkan *Python + RAG + workflow automation*, dengan Git dan CI/CD sebagai syarat dasar engineering. Pasangan skill paling erat: `automation ↔ workflow` (86 lowongan), `git ↔ workflow` (80), `automation ↔ python` (77), `automation ↔ rag` (77).
 
 ## Cara Menjalankan
 

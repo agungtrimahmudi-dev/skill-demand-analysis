@@ -1,17 +1,17 @@
 # Project Ideas — Based on Skill Gaps & Agung's Strengths
-*Generated: 2026-12-21 03:16*
+*Generated: 2026-12-28 03:11*
 
 ## 🎯 Konsep: Proyek nyata yang menutupi gap skill tinggi, leverage strength Agung (n8n, Python, RAG, automation, self-hosted infra)
 
 ## 💡 Proyek Prioritas (gap >15% demand, Agung belum punya bukti terverifikasi)
 ### CI/CD Pipeline untuk Automation Repo  
-*Menutupi gap **ci/cd** (27.7% demand)*  
+*Menutupi gap **ci/cd** (26.6% demand)*  
 GitHub Actions matrix build + lint + pytest + coverage gate + auto-deploy VPS via SSH; reusable workflow untuk semua repo automation Agung  
 **Stack:** ci/cd, n8n, Python, Docker, GitHub Actions  
 **Output repo:** `agungtrimahmudi-dev/ci-cd-pipeline-untuk-automation-repo`  
 
 ### Azure Functions Workflow  
-*Menutupi gap **azure** (17.0% demand)*  
+*Menutupi gap **azure** (16.3% demand)*  
 Durable Functions untuk orchestration panjang, integrasi Logic Apps  
 **Stack:** azure, n8n, Python, Docker, GitHub Actions  
 **Output repo:** `agungtrimahmudi-dev/azure-functions-workflow`  

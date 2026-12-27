@@ -1,68 +1,68 @@
 # Skill Gap Report — Industrial Demand vs Agung's Skills
-*Generated: 2026-12-21 03:16 | Jobs analyzed: 224*
+*Generated: 2026-12-28 03:11 | Jobs analyzed: 312*
 
 ## 📊 Top 30 Demanded Skills
 | Rank | Skill | Demand (#JD) | % of Jobs | Agung Has | Priority |
 |------|-------|-------------|-----------|-----------|----------|
-| 1 | **git** | 108 | 48.2% | ✅ | LOW |
-| 2 | **automation** | 105 | 46.9% | ✅ | LOW |
-| 3 | **workflow** | 102 | 45.5% | ✅ | LOW |
-| 4 | **rag** | 98 | 43.8% | ✅ | LOW |
-| 5 | **python** | 97 | 43.3% | ✅ | LOW |
-| 6 | **rest** | 84 | 37.5% | ✅ | LOW |
-| 7 | **react** | 69 | 30.8% | ✅ | LOW |
-| 8 | **llm** | 67 | 29.9% | ✅ | LOW |
-| 9 | **ci/cd** | 62 | 27.7% | ❌ | HIGH |
-| 10 | **java** | 59 | 26.3% | ✅ | LOW |
-| 11 | **aws** | 55 | 24.6% | ✅ | LOW |
-| 12 | **javascript** | 51 | 22.8% | ✅ | LOW |
-| 13 | **typescript** | 43 | 19.2% | ✅ | LOW |
-| 14 | **rust** | 38 | 17.0% | ❌ | MED |
-| 15 | **azure** | 38 | 17.0% | ❌ | MED |
-| 16 | **docker** | 34 | 15.2% | ✅ | LOW |
-| 17 | **gcp** | 31 | 13.8% | ❌ | MED |
-| 18 | **kubernetes** | 25 | 11.2% | ❌ | MED |
-| 19 | **node.js** | 25 | 11.2% | ❌ | MED |
-| 20 | **vector** | 24 | 10.7% | ❌ | MED |
-| 21 | **vue** | 23 | 10.3% | ❌ | MED |
-| 22 | **next.js** | 22 | 9.8% | ✅ | LOW |
-| 23 | **embedding** | 20 | 8.9% | ✅ | LOW |
-| 24 | **angular** | 20 | 8.9% | ❌ | MED |
-| 25 | **postgresql** | 19 | 8.5% | ✅ | LOW |
-| 26 | **express** | 19 | 8.5% | ❌ | MED |
-| 27 | **github** | 18 | 8.0% | ✅ | LOW |
-| 28 | **terraform** | 17 | 7.6% | ❌ | MED |
-| 29 | **email** | 16 | 7.1% | ✅ | LOW |
-| 30 | **scoring** | 15 | 6.7% | ✅ | LOW |
+| 1 | **git** | 148 | 47.4% | ✅ | LOW |
+| 2 | **automation** | 144 | 46.2% | ✅ | LOW |
+| 3 | **workflow** | 142 | 45.5% | ✅ | LOW |
+| 4 | **python** | 139 | 44.6% | ✅ | LOW |
+| 5 | **rag** | 135 | 43.3% | ✅ | LOW |
+| 6 | **rest** | 116 | 37.2% | ✅ | LOW |
+| 7 | **react** | 98 | 31.4% | ✅ | LOW |
+| 8 | **llm** | 95 | 30.4% | ✅ | LOW |
+| 9 | **java** | 83 | 26.6% | ✅ | LOW |
+| 10 | **ci/cd** | 83 | 26.6% | ❌ | HIGH |
+| 11 | **aws** | 73 | 23.4% | ✅ | LOW |
+| 12 | **javascript** | 71 | 22.8% | ✅ | LOW |
+| 13 | **typescript** | 63 | 20.2% | ✅ | LOW |
+| 14 | **rust** | 51 | 16.3% | ❌ | MED |
+| 15 | **azure** | 51 | 16.3% | ❌ | MED |
+| 16 | **docker** | 44 | 14.1% | ✅ | LOW |
+| 17 | **gcp** | 42 | 13.5% | ❌ | MED |
+| 18 | **node.js** | 38 | 12.2% | ❌ | MED |
+| 19 | **next.js** | 36 | 11.5% | ✅ | LOW |
+| 20 | **kubernetes** | 34 | 10.9% | ❌ | MED |
+| 21 | **vue** | 33 | 10.6% | ❌ | MED |
+| 22 | **vector** | 32 | 10.3% | ❌ | MED |
+| 23 | **postgresql** | 28 | 9.0% | ✅ | LOW |
+| 24 | **embedding** | 28 | 9.0% | ✅ | LOW |
+| 25 | **angular** | 26 | 8.3% | ❌ | MED |
+| 26 | **github** | 24 | 7.7% | ✅ | LOW |
+| 27 | **email** | 24 | 7.7% | ✅ | LOW |
+| 28 | **express** | 23 | 7.4% | ❌ | MED |
+| 29 | **terraform** | 22 | 7.1% | ❌ | MED |
+| 30 | **scoring** | 21 | 6.7% | ✅ | LOW |
 
 ## 🎯 High-Priority Gaps (demand >20%, Agung missing)
-- **ci/cd** — 62 JD (27.7%)
+- **ci/cd** — 83 JD (26.6%)
 
 ## 🟡 Medium Gaps (demand 10–20%, Agung missing)
-- **rust** — 38 JD (17.0%)
-- **azure** — 38 JD (17.0%)
-- **gcp** — 31 JD (13.8%)
-- **kubernetes** — 25 JD (11.2%)
-- **node.js** — 25 JD (11.2%)
-- **vector** — 24 JD (10.7%)
-- **vue** — 23 JD (10.3%)
+- **rust** — 51 JD (16.3%)
+- **azure** — 51 JD (16.3%)
+- **gcp** — 42 JD (13.5%)
+- **node.js** — 38 JD (12.2%)
+- **kubernetes** — 34 JD (10.9%)
+- **vue** — 33 JD (10.6%)
+- **vector** — 32 JD (10.3%)
 
 ## 🔗 Top Co-occurrences (skill pairs)
-- **git** → workflow(58), automation(52), python(52), rag(50), ci/cd(45)
-- **automation** → workflow(63), python(55), rag(54), git(52), rest(36)
-- **workflow** → automation(63), git(58), python(53), rag(50), llm(47)
-- **rag** → automation(54), python(53), workflow(50), git(50), rest(43)
-- **python** → automation(55), workflow(53), rag(53), git(52), llm(41)
-- **rest** → git(44), react(44), rag(43), workflow(42), java(38)
-- **react** → rest(44), git(39), typescript(38), java(37), javascript(36)
-- **llm** → workflow(47), python(41), rag(40), git(35), automation(33)
-- **ci/cd** → git(45), rest(38), workflow(37), python(36), react(33)
-- **java** → javascript(51), rest(38), react(37), workflow(31), python(30)
-- **aws** → rag(33), python(31), ci/cd(28), git(28), gcp(27)
-- **javascript** → java(51), react(36), rest(30), workflow(27), git(26)
-- **typescript** → react(38), rest(30), git(24), ci/cd(23), workflow(22)
-- **rust** → git(27), rag(25), llm(20), workflow(17), automation(17)
-- **azure** → aws(25), git(24), python(24), rag(23), ci/cd(22)
+- **git** → workflow(80), python(73), automation(69), rag(66), rest(61)
+- **automation** → workflow(86), python(77), rag(77), git(69), rest(48)
+- **workflow** → automation(86), git(80), python(76), rag(70), llm(67)
+- **python** → automation(77), workflow(76), rag(74), git(73), llm(61)
+- **rag** → automation(77), python(74), workflow(70), git(66), rest(57)
+- **rest** → react(63), git(61), workflow(58), rag(57), python(52)
+- **react** → rest(63), typescript(57), git(55), java(53), javascript(50)
+- **llm** → workflow(67), python(61), rag(57), automation(48), git(47)
+- **java** → javascript(71), react(53), rest(52), python(42), workflow(42)
+- **ci/cd** → git(56), workflow(51), rest(50), python(49), react(43)
+- **aws** → python(44), rag(43), ci/cd(39), gcp(37), git(37)
+- **javascript** → java(71), react(50), rest(42), workflow(37), git(37)
+- **typescript** → react(57), rest(44), git(36), workflow(32), java(32)
+- **rust** → git(35), rag(33), llm(27), python(26), workflow(23)
+- **azure** → aws(33), python(33), git(32), rag(31), ci/cd(30)
 
 ---
 ## 🧪 Metodologi
